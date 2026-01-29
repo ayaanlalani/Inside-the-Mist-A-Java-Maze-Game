@@ -1,0 +1,216 @@
+/*
+ * style.css – Inside The Mist
+ * Applies dark horror theme inspired by Dead by Daylight.
+ * Works with video background.
+ */
+
+/* --- Font Imports --- */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oxanium&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap');
+
+/* --- Root Styling --- */
+.root {
+    -fx-background-color: black;
+}
+
+/* --- Title Styles --- */
+#title-label {
+    -fx-font-family: 'Cinzel Decorative', serif;
+    -fx-font-size: 110px;
+    -fx-font-weight: 700;
+    -fx-text-fill: linear-gradient(to bottom, #d8d8d8, #4a4a4a);
+    -fx-effect: dropshadow(gaussian, rgba(255, 0, 0, 0.6), 40, 0.5, 0, 0);
+    -fx-letter-spacing: 3px;
+    -fx-padding: 30px;
+    -fx-text-alignment: center;
+}
+
+/* --- Buttons --- */
+.button {
+    -fx-font-family: 'Bebas Neue', sans-serif;
+    -fx-font-size: 32px;
+    -fx-letter-spacing: 2px;
+    -fx-background-color: rgba(15, 15, 15, 0.85);
+    -fx-border-color: #ff3b3b;
+    -fx-border-width: 2;
+    -fx-text-fill: #dddddd;
+    -fx-pref-width: 320px;
+    -fx-cursor: hand;
+    -fx-padding: 12 30;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+    -fx-effect: dropshadow(gaussian, rgba(255, 0, 0, 0.3), 8, 0.2, 0, 2);
+}
+
+.button:hover {
+    -fx-background-color: rgba(255, 0, 0, 0.4);
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, #ff3b3b, 15, 0.0, 0, 0);
+}
+
+/* --- Toggle Buttons (Sound ON/OFF etc.) --- */
+.toggle-button {
+    -fx-font-family: 'Bebas Neue', sans-serif;
+    -fx-font-size: 30px;
+    -fx-text-fill: #dddddd;
+    -fx-background-color: rgba(15, 15, 15, 0.85);
+    -fx-border-color: #ff3b3b;
+    -fx-border-width: 2;
+    -fx-pref-width: 320px;
+    -fx-cursor: hand;
+    -fx-padding: 12 30;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+    -fx-effect: dropshadow(gaussian, rgba(255, 0, 0, 0.3), 8, 0.2, 0, 2);
+}
+
+.toggle-button:hover {
+    -fx-background-color: rgba(255, 0, 0, 0.35);
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, #ff3b3b, 15, 0.0, 0, 0);
+}
+
+.toggle-button:selected {
+    -fx-background-color: rgba(255, 0, 0, 0.45);
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(255, 0, 0, 0.5), 12, 0.4, 0, 2);
+}
+
+/* --- Text Utility --- */
+.text-align-center {
+    -fx-text-alignment: center;
+}
+
+/* --- HUD Label --- */
+#hud-label {
+    -fx-font-family: 'Arial', 'Bebas Neue', sans-serif;
+    -fx-font-size: 22px; 
+    -fx-text-fill: #EAEAEA; 
+    -fx-background-color: rgba(20, 20, 20, 0.85);
+    -fx-padding: 8px 15px; 
+    -fx-background-radius: 4px; 
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.9), 5, 0.0, 0, 1);
+}
+
+/* --- Volume Slider --- */
+.slider {
+    -fx-pref-width: 300px;
+}
+
+.slider .track {
+    -fx-background-color: linear-gradient(to right, #2a2a2a, #444);
+    -fx-background-radius: 5px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 8, 0, 0, 1);
+}
+
+.slider .thumb {
+    -fx-background-color: linear-gradient(to bottom, #ff3b3b, #800000);
+    -fx-background-radius: 50%;
+    -fx-effect: dropshadow(gaussian, rgba(255,0,0,0.4), 10, 0.2, 0, 0);
+}
+
+.slider:hover .thumb {
+    -fx-background-color: linear-gradient(to bottom, #ff5c5c, #b30000);
+    -fx-effect: dropshadow(gaussian, #ff3b3b, 15, 0.2, 0, 0);
+}
+
+.slider .axis {
+    -fx-tick-label-fill: #aaaaaa;
+    -fx-font-size: 10px;
+}
+
+/* --- Game-End Screen Titles --- */
+.game-over-title {
+    -fx-text-fill: #D0342C;
+    -fx-effect: dropshadow(gaussian, #D0342C, 15, 0.0, 0, 0);
+}
+
+.game-won-title {
+    -fx-text-fill: #228B22;
+    -fx-effect: dropshadow(gaussian, #228B22, 15, 0.0, 0, 0);
+}
+
+/* --- Pop-up Menu Container --- */
+.pause-menu-container {
+    -fx-background-color: rgba(20, 20, 20, 0.95);
+    -fx-background-radius: 0;
+    -fx-border-color: #444444;
+    -fx-border-width: 2;
+    -fx-padding: 25px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 20, 0, 0, 0);
+}
+
+/* --- Pause Menu Layout --- */
+.pause-menu-layout {
+    -fx-background-color: rgba(10, 10, 10, 0.85);
+    -fx-padding: 25px;
+    -fx-spacing: 15px;
+    -fx-alignment: center;
+    -fx-border-color: #ff3b3b;
+    -fx-border-width: 2;
+    -fx-border-radius: 3px;
+    -fx-background-radius: 3px;
+    -fx-effect: dropshadow(gaussian, rgba(255, 0, 0, 0.25), 15, 0.2, 0, 0);
+}
+
+/* --- Warning Prompt Container --- */
+.warning-prompt-container {
+    -fx-background-color: rgba(25, 25, 25, 0.96);
+    -fx-border-color: #b30000;
+    -fx-border-width: 2;
+    -fx-padding: 30px;
+    -fx-background-radius: 2px;
+    -fx-border-radius: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.9), 25, 0.3, 0, 0);
+}
+
+/* --- Info Header (Volume / Warning labels) --- */
+.info-header {
+    -fx-font-family: 'Cinzel Decorative', serif;
+    -fx-font-size: 34px;
+    -fx-text-fill: linear-gradient(to bottom, #e3e3e3, #5a5a5a);
+    -fx-font-weight: 600;
+    -fx-effect: dropshadow(gaussian, rgba(255, 0, 0, 0.4), 20, 0.2, 0, 0);
+    -fx-padding: 5px 0;
+    -fx-text-alignment: center;
+}
+
+/* --- Instruction / Info Text (How To Play, Prompts) --- */
+.info-text {
+    -fx-font-family: 'Oxanium', sans-serif;
+    -fx-font-size: 28px;
+    -fx-text-fill: #d0d0d0;
+    -fx-line-spacing: 10px;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+    -fx-wrap-text: true;
+    -fx-effect: dropshadow(gaussian, rgba(255, 0, 0, 0.4), 20, 0.2, 0, 2);
+    -fx-padding: 20px;
+}
+
+/* --- Final Score Headers --- */
+.final-score-header {
+    -fx-font-family: 'Cinzel Decorative', serif;
+    -fx-font-size: 46px;
+    -fx-font-weight: 700;
+    -fx-text-fill: linear-gradient(to bottom, #b33a3a, #2a0000);
+    -fx-effect: dropshadow(gaussian, rgba(120, 0, 0, 0.5), 18, 0.4, 0, 0);
+    -fx-text-alignment: center;
+    -fx-padding: 10px 0;
+    -fx-opacity: 0.95;
+}
+
+.final-score-header-victory {
+    -fx-font-family: 'Cinzel Decorative', serif;
+    -fx-font-size: 46px;
+    -fx-font-weight: 700;
+    -fx-text-fill: linear-gradient(to bottom, #5fc37d, #0a2a1a);
+    -fx-effect: dropshadow(gaussian, rgba(0, 80, 0, 0.45), 18, 0.4, 0, 0);
+    -fx-text-alignment: center;
+    -fx-padding: 10px 0;
+    -fx-opacity: 0.95;
+}
